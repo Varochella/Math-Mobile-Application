@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "917515712739",
+    "project_id": "finalprojectbncc",
+    "storage_bucket": "finalprojectbncc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:917515712739:android:9b22220b9036b8ed2cedd6",
+        "android_client_info": {
+          "package_name": "com.example.final_project_bncc"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCuk9I5wfLmiuVd4YYvoAmWasLY8fKCO3o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
